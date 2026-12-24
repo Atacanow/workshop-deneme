@@ -1,0 +1,3 @@
+# workshop-deneme 
+
+eğitim şeyi
