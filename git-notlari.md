@@ -1,18 +1,21 @@
-# Git notları
+git notları==
 
-## Local ve remote
+local repo benim bilgisayardaki kopya commit atınca ilk buraya kaydoluyo internet de istemiyo
 
-- Local repo: bilgisayardaki kopya. Commit'ler önce buraya kaydedilir, internet gerekmez.
-- Remote repo: GitHub'daki kopya. Adı genelde `origin` olur.
-- Push local'deki commit'leri remote'a gönderir, pull remote'takileri local'e alır.
+remote repo githubdaki kopya adı genelde origin oluyo
 
-## Kullanılan komutlar
+push bendekini githuba yolluyo pull githubdakini bana çekiyo
 
-| Komut | Ne yapar |
-|---|---|
-| `git status` | Hangi dosyalar değişmiş gösterir |
-| `git diff` | Satır satır neyin değiştiğini gösterir |
-| `git add` | Değişikliği commit'e hazırlar |
-| `git commit -m "mesaj"` | Hazırlanan değişikliği kaydeder |
-| `git push` | Commit'leri GitHub'a gönderir |
-| `git pull` | GitHub'daki değişiklikleri alır |
+komutlar=
+
+git status hangi dosya değişmiş onu gösteriyo
+
+git diff dosyada neyi değiştirmişim satır satır gösteriyo
+
+git add değişikliği commite hazırlıyo
+
+git commit -m "mesaj" hazırladığımı kaydediyo
+
+git push commitleri githuba yolluyo
+
+git pull githubda ne değiştiyse bana çekiyo
